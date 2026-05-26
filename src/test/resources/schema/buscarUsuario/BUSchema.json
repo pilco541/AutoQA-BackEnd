@@ -1,0 +1,15 @@
+{
+  "usuarioEncontrado" : {
+    "nome": "#string",
+    "email": "#string",
+    "password": "#string",
+    "administrador": "#string? _ == 'true' || _ == 'false'",
+    "_id": "#string"
+  },
+  "usuarioNoEncontrado" : {
+    "message": "#string"
+  },
+  "usuarioInvalido" : {
+    "id" : "#string"
+  }
+}

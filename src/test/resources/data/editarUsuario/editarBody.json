@@ -1,0 +1,20 @@
+{
+  "editarDatosValidos" : {
+    "nome": "nombreEditado",
+    "email": "beltrano1@qa.com.br",
+    "password": "contraseñaEditada",
+    "administrador": "false"
+  },
+  "editarCorreoExistente" : {
+    "nome": "nombreEditado",
+    "email": "fulano@qa.com",
+    "password": "contraseñaEditada",
+    "administrador": "false"
+  },
+  "editarIdNoRegistrado" : {
+    "nome": "nombre",
+    "email": "mamani@qa.com",
+    "password": "contraseña",
+    "administrador": "false"
+  }
+}

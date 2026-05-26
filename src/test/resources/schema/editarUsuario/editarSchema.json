@@ -1,0 +1,9 @@
+{
+  "usuarioEditado" : {
+    "message": "#string"
+  },
+  "usuarioRegistrado" :{
+    "message": "#string",
+    "_id": "#string"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "registroDatosValidos" : [
+    {
+      "nome": "Fulano da Silva",
+      "email": "alfa@gmail.com",
+      "password": "teste",
+      "administrador": "true"
+    }
+  ],
+  "registroDatosInvalidos": [
+    {
+      "nome": "Ruggero",
+      "email": "bento@qa.com",
+      "password": "abcd",
+      "administrador": "false"
+    }
+  ]
+}

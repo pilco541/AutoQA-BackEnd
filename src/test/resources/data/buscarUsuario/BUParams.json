@@ -1,0 +1,30 @@
+{
+  "usuarioExistente": {
+    "_id": "0uxuPY0cbmQhpEz1"
+  },
+  "usuarioNoExistente" : {
+    "_id": "123456789acbdwer"
+  },
+    "usuarioInvalido" :
+      [
+        {
+          "_id": "ABC123"
+        },
+        {
+          "_id": "1234567890ABCDEFG"
+        },
+        {
+          "_id": "ABC123!@#XYZ7890"
+        },
+        {
+          "_id": "1234567890123456"
+        },
+        {
+          "_id": "ABCDEFGHIJKLMNOP"
+        },
+        {
+          "_id": null
+        }
+      ]
+
+}

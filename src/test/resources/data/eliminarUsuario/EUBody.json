@@ -1,0 +1,9 @@
+{
+  "usuarioNuevo" :
+    {
+      "nome": "Mengano",
+      "email": "abcps@gmail.com",
+      "password": "teste",
+      "administrador": "false"
+    }
+}
